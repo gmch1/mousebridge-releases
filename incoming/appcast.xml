@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>MouseBridge</title>
         <item>
-            <title>0.2.9</title>
-            <pubDate>Sun, 01 Nov 2026 10:24:01 +0000</pubDate>
-            <sparkle:version>2009</sparkle:version>
-            <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+            <title>0.2.10</title>
+            <pubDate>Mon, 02 Nov 2026 08:04:41 +0000</pubDate>
+            <sparkle:version>2010</sparkle:version>
+            <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/gmch1/mousebridge-releases/releases/download/v0.2.9/MouseBridge-v0.2.9-macOS.zip" length="1253975" type="application/octet-stream" sparkle:edSignature="HKGUkDS/dBLPu8uDl4VNSkNpCbKLchWkZzzZS1wkVlAFHCFw+LOSZ/wUnqBjL7vZUGCg/fCshusiIgrbQO4dDw=="></enclosure>
+            <enclosure url="https://github.com/gmch1/mousebridge-releases/releases/download/v0.2.10/MouseBridge-v0.2.10-macOS.zip" length="1255879" type="application/octet-stream" sparkle:edSignature="lBEYwVBkR/KqNv54eaeAVBT/I9dKGL6uRuJUo7IMH6wZRjHFQ5MG3ZRvS3x7BESCCjXimxY2L/yrsTE006IABA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: cL7xQDBJYb/Qxf9n57APoEFLi0UM4pz+75L4ZDP0mckP887xev8v+TLBOdRPURRIvul5Z5MYjEK/tuyj+9gpCA==
-length: 1145
+edSignature: j16uhXMhKpRd2rHrUC1i6XvyxYR6Fb4xeOiRao+X+xxR/mTLpwf6ANblacKLcpuxvjxQCeFzRJpPR1cbzDOfAg==
+length: 1149
 -->
