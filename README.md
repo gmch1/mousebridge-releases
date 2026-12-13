@@ -6,9 +6,9 @@ MouseBridge 是适用于 macOS 和 Windows 的轻量原生鼠标工具，支持�
 
 ## Windows
 
-[下载 Windows x64 免安装版](https://github.com/gmch1/mousebridge-releases/releases/download/windows-v0.2.1/MouseBridge-v0.2.1-win-x64.zip) · [安装与设置](https://github.com/gmch1/mousebridge/blob/main/platforms/windows/README.md)
+[下载 Windows x64 免安装版](https://github.com/gmch1/mousebridge-releases/releases/download/windows-v0.2.2/MouseBridge-v0.2.2-win-x64.zip) · [安装与设置](https://github.com/gmch1/mousebridge/blob/main/platforms/windows/README.md)
 
-Windows 10 22H2 和 Windows 11 x64 用户可解压后运行 `MouseBridge.exe`。新版采用 Rust 和原生 Win32 控件，无需安装 .NET。关闭窗口后，点击托盘中的蓝底白鼠标图标或再次启动程序即可打开设置。界面默认跟随系统，可在“界面语言”中切换简体中文和英文。M750 L 蓝牙输入和 DPI 尚待 Windows 实机验证。
+Windows 10 22H2 和 Windows 11 x64 用户可解压后运行 `MouseBridge.exe`。新版采用 Rust 和原生 Win32 控件，无需安装 .NET。关闭窗口后，点击托盘中的蓝底白鼠标图标或再次启动程序即可打开设置。界面默认跟随系统，可在“界面语言”中切换简体中文和英文。如需自启动，请勾选“登录时自动启动（仅驻留托盘）”后保存。M750 L 蓝牙输入和 DPI 尚待 Windows 实机验证。
 
 ## macOS
 
