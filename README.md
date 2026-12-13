@@ -1,19 +1,26 @@
 # MouseBridge 下载与更新
 
-[下载最新安装包](https://github.com/gmch1/mousebridge-releases/releases)
+MouseBridge 是适用于 macOS 和 Windows 的轻量原生鼠标工具，支持按键映射、滚轮控制和部分 Logitech 鼠标的硬件 DPI 调节。
 
-MouseBridge 是原生 macOS 鼠标按键映射、触控板多指快捷键、滚轮与 Logitech DPI 工具。
+[项目主页](https://github.com/gmch1/mousebridge) · [所有版本](https://github.com/gmch1/mousebridge-releases/releases)
 
-- macOS 13 及以上；当前发布的应用针对 Apple Silicon。
+## Windows
+
+[下载 Windows x64 免安装版](https://github.com/gmch1/mousebridge-releases/releases/download/windows-v0.2.0/MouseBridge-v0.2.0-win-x64.zip) · [安装与设置](https://github.com/gmch1/mousebridge/blob/main/platforms/windows/README.md)
+
+Windows 10 22H2 和 Windows 11 x64 用户可解压后运行 `MouseBridge.exe`。新版采用 Rust 和原生 Win32 控件，无需安装 .NET。关闭窗口后，点击托盘中的蓝底白鼠标图标或再次启动程序即可打开设置。M750 L 蓝牙输入和 DPI 尚待 Windows 实机验证。
+
+## macOS
+
+[下载 macOS 版](https://github.com/gmch1/mousebridge-releases/releases) · [安装与设置](https://github.com/gmch1/mousebridge/blob/main/README.zh-CN.md)
+
+- 支持 macOS 13 及以上，当前发布的应用针对 Apple Silicon。
 - 将滚轮中键设为 `cmd+left click`，即可模拟 Command + 左键点击链接。
-- 从 0.2.5 开始，菜单栏提供“检查更新…”及“自动检查更新”。旧版需要先手动安装一次。
-- 更新包与更新清单使用 Ed25519 签名。没有 Apple 公证的版本标为预发布版，首次运行
-  可能需要在系统设置中允许打开。
+- 从 0.2.5 开始，菜单栏提供“检查更新…”及“自动检查更新”。更早版本需要先手动安装一次。
+- 没有 Apple 公证的版本标为预发布版，首次运行可能需要在系统设置中允许打开。
 
-本仓库只存放公开分发所需文件和发布工具，不包含开发仓库的 Git 历史、个人配置、令牌
-或私钥。每个版本的完整对应源码以 `MouseBridge-v<版本>-source.zip` 附件提供，包含构建
-脚本和许可证。请使用该附件，而非 GitHub 自动生成的本下载仓库源码归档。
+## 更新与源码
 
-应用采用 GPL-3.0-or-later；具体许可证与第三方声明随安装包及对应源码提供。
+请从带版本号的 Release 下载安装 ZIP。应用通过 Ed25519 签名验证更新，Windows 和 macOS 客户端分别使用 `windows-appcast` 和 `appcast`。
 
-`appcast` 是客户端使用的滚动签名更新清单；用户请下载带版本号 Release 中的安装 ZIP。
+应用采用 GPL-3.0-or-later。每个版本的完整对应源码包含构建脚本和许可证。请下载同一 Release 中的源码附件，Windows 为 `MouseBridge-v<版本>-win-source.zip`，macOS 为 `MouseBridge-v<版本>-source.zip`。GitHub 自动生成的源码归档只包含此下载仓库的文件。
